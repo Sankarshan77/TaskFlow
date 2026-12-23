@@ -1,0 +1,123 @@
+
+/* Main page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #6a94d4;
+    margin: 0;
+    padding: 40px;
+}
+
+/* Main container */
+.container {
+    max-width: 6000px;
+    margin: auto;
+    background-color: white;
+    padding: 50px;
+    border-radius: 12px;
+}
+
+/* Task input */
+.task-input {
+    width: 100%;
+}
+
+.task-input input {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+/* General buttons */
+button {
+    padding: 9px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    opacity: 0.85;
+    transform: translateY(-1px);
+}
+
+/* Add Task button */
+#addTaskBtn {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+}
+
+#addTaskBtn:hover {
+    background-color: #388E3C;
+}
+
+/* Edit button */
+.edit-btn {
+    background-color: #2196F3;
+    color: white;
+}
+
+.edit-btn:hover {
+    background-color: #1976D2;
+}
+
+/* Delete button */
+.delete-btn {
+    background-color: #f44336;
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #d32f2f;
+}
+
+/* Task list */
+.task-list {
+    display: block;
+    margin-top: 25px;
+}
+
+.task-list h2 {
+    margin-bottom: 12px;
+}
+
+#taskList {
+    width: 100%;
+    padding: 0;
+    margin-top: 20px;
+    list-style: none;
+}
+
+/* Individual task row */
+#taskList li {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    gap: 10px;
+    padding: 12px 15px;
+    margin-bottom: 12px;
+    background-color: #f4f6fa;
+    border-radius: 8px;
+}
+
+/* Task text */
+.task-text {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Keep buttons from shrinking */
+.delete-btn,
+.edit-btn {
+    flex-shrink: 0;
+}
